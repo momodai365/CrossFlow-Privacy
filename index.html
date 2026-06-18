@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrossFlow Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; color: #1a1a1a; line-height: 1.7; }
+    .header { background: #1976D2; color: #fff; padding: 32px 20px 24px; text-align: center; }
+    .header h1 { font-size: 1.6rem; font-weight: 700; letter-spacing: 0.02em; }
+    .lang-tabs { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+    .lang-btn { background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.5); border-radius: 20px; padding: 6px 18px; cursor: pointer; font-size: 0.9rem; transition: background 0.2s; }
+    .lang-btn.active, .lang-btn:hover { background: rgba(255,255,255,0.95); color: #1976D2; }
+    .container { max-width: 760px; margin: 32px auto; padding: 0 20px 60px; }
+    .policy { display: none; background: #fff; border-radius: 12px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .policy.active { display: block; }
+    .policy-heading { font-size: 1.3rem; font-weight: 700; margin-bottom: 4px; }
+    .policy-date { font-size: 0.85rem; color: #666; margin-bottom: 28px; }
+    .section { margin-bottom: 24px; }
+    .section-title { font-size: 1rem; font-weight: 700; color: #1976D2; margin-bottom: 8px; }
+    .section-body { font-size: 0.95rem; color: #333; white-space: pre-line; }
+    @media (max-width: 600px) {
+      .policy { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>CrossFlow</h1>
+  <div class="lang-tabs">
+    <button class="lang-btn active" onclick="switchLang('ja')">日本語</button>
+    <button class="lang-btn" onclick="switchLang('en')">English</button>
+    <button class="lang-btn" onclick="switchLang('zh')">中文</button>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- 日本語 -->
+  <div class="policy active" id="lang-ja">
+    <div class="policy-heading">CrossFlow プライバシーポリシー</div>
+    <div class="policy-date">最終更新日：2025年6月6日</div>
+
+    <div class="section">
+      <div class="section-title">1. 基本方針</div>
+      <div class="section-body">CrossFlow（以下「本アプリ」）は、同一ネットワーク内でのファイル転送を目的としたアプリです。お客様のプライバシーを尊重し、収集する情報を必要最小限にとどめることを基本方針としています。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">2. 収集する情報</div>
+      <div class="section-body">本アプリは端末内に以下の情報を保存します。
+
+• デバイス名（ニックネーム）：ペアリング時に相手に表示するため端末内に保存されます。
+• ペアリング済み連絡先：QRコードで登録した相手のデバイス名とIDを端末内に保存します。
+• アプリ設定：テーマ・通知などの設定値を端末内に保存します。
+• 転送履歴：送受信したファイルのメタデータ（ファイル名・日時）を端末内に保存します。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">3. 収集しない情報</div>
+      <div class="section-body">本アプリは以下の情報を収集・送信しません。
+
+• 転送するファイルの内容（ファイルはデバイス間を直接転送されます）
+• 位置情報
+• 端末の連絡先・カメラ・マイクへのアクセス情報（QRスキャン以外）
+• 行動ログ・分析データ
+• 広告識別子</div>
+    </div>
+    <div class="section">
+      <div class="section-title">4. データの送信先</div>
+      <div class="section-body">ファイル転送は強力な暗号化のうえ、すべてP2P通信（デバイス間の直接通信）で行われます。転送データが外部サーバを経由することはありません。
+
+ただし、WebRTC接続が確立できない場合に限り、TURNリレーサーバを経由した接続が使用されます。この場合でも転送データは暗号化されており、第三者がその内容を知ることはできません。
+
+デバイス探索にはmDNS（ローカルネットワーク内のみ）を使用します。シグナリングサーバは接続確立のみに使用され、ファイルの内容は送信されません。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">5. サードパーティへの情報提供</div>
+      <div class="section-body">本アプリは、お客様の情報を第三者に販売・提供・開示しません。ただし、法令に基づく要請があった場合を除きます。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">6. 情報の削除</div>
+      <div class="section-body">アプリをアンインストールすることで、端末内に保存されたすべての設定・ペアリング情報・転送履歴が削除されます。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">7. お子様のプライバシー</div>
+      <div class="section-body">本アプリは13歳未満のお子様を対象としておらず、意図的に個人情報を収集することはありません。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">8. ポリシーの変更</div>
+      <div class="section-body">本ポリシーを改定する場合は、アプリのアップデートとともに最終更新日を変更してお知らせします。引き続き本アプリをご利用いただくことで、改定後のポリシーに同意したものとみなされます。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">9. お問い合わせ</div>
+      <div class="section-body">プライバシーに関するご質問・ご意見は、アプリのサポートページよりお問い合わせください。</div>
+    </div>
+  </div>
+
+  <!-- English -->
+  <div class="policy" id="lang-en">
+    <div class="policy-heading">CrossFlow Privacy Policy</div>
+    <div class="policy-date">Last updated: June 6, 2025</div>
+
+    <div class="section">
+      <div class="section-title">1. Basic policy</div>
+      <div class="section-body">CrossFlow ("the App") is an app for transferring files within the same network. We respect your privacy and our basic policy is to keep the information we collect to the minimum necessary.</div>
+    </div>
+    <div class="section">
+      <div class="section-title">2. Information we collect</div>
+      <div class="section-body">The App stores the following information on your device:
+
+• Device name (nickname): stored on your device to display to the other party during pairing.
+• Paired contacts: the device name and ID of contacts registered via QR code are stored on your device.
+• App settings: theme, notification, and other setting values are stored on your device.
+• Transfer history: metadata (file names, dates/times) of sent and received files are stored on your device.</div>
+    </div>
+    <div class="section">
+      <div class="section-title">3. Information we do not collect</div>
+      <div class="section-body">The App does not collect or transmit any of the following:
+
+• The contents of transferred files (files are transferred directly between devices)
+• Location data
+• Access to your device's contacts, camera, or microphone (other than for QR scanning)
+• Behavioral logs or analytics data
+• Advertising identifiers</div>
+    </div>
+    <div class="section">
+      <div class="section-title">4. Where data is sent</div>
+      <div class="section-body">File transfers are strongly encrypted and conducted entirely over peer-to-peer connections (direct device-to-device communication). Transfer data never passes through an external server.
+
+However, if a WebRTC connection cannot be established, a TURN relay server is used instead. Even in this case, the data transferred remains encrypted, so its contents cannot be exposed to third parties.
+
+Device discovery uses mDNS (local network only). The signaling server is used only to establish connections; no file contents are sent through it.</div>
+    </div>
+    <div class="section">
+      <div class="section-title">5. Sharing information with third parties</div>
+      <div class="section-body">The App does not sell, provide, or disclose your information to third parties, except where required by law.</div>
+    </div>
+    <div class="section">
+      <div class="section-title">6. Deleting information</div>
+      <div class="section-body">Uninstalling the App deletes all settings, pairing information, and transfer history stored on your device.</div>
+    </div>
+    <div class="section">
+      <div class="section-title">7. Children's privacy</div>
+      <div class="section-body">The App is not intended for children under 13, and we do not intentionally collect personal information from them.</div>
+    </div>
+    <div class="section">
+      <div class="section-title">8. Changes to this policy</div>
+      <div class="section-body">If this policy is revised, we will update the "last updated" date along with the app update. Continued use of the App after a revision constitutes acceptance of the revised policy.</div>
+    </div>
+    <div class="section">
+      <div class="section-title">9. Contact us</div>
+      <div class="section-body">If you have any questions or comments about privacy, please contact us via the app's support page.</div>
+    </div>
+  </div>
+
+  <!-- 中文 -->
+  <div class="policy" id="lang-zh">
+    <div class="policy-heading">CrossFlow 隐私政策</div>
+    <div class="policy-date">最后更新日期：2025年6月6日</div>
+
+    <div class="section">
+      <div class="section-title">1. 基本方针</div>
+      <div class="section-body">CrossFlow（以下称"本应用"）是一款用于在同一网络内传输文件的应用。我们尊重您的隐私，基本方针是将收集的信息控制在最小必要范围内。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">2. 我们收集的信息</div>
+      <div class="section-body">本应用在设备中保存以下信息：
+
+• 设备名称（昵称）：在配对时显示给对方，保存在设备本地。
+• 已配对的联系人：通过二维码注册的对方设备名称和ID，保存在设备本地。
+• 应用设置：主题、通知等设置值，保存在设备本地。
+• 传输历史：已发送/接收文件的元数据（文件名、日期时间），保存在设备本地。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">3. 我们不收集的信息</div>
+      <div class="section-body">本应用不会收集或发送以下信息：
+
+• 所传输文件的内容（文件在设备之间直接传输）
+• 位置信息
+• 设备联系人、相机、麦克风的访问信息（二维码扫描除外）
+• 行为日志・分析数据
+• 广告标识符</div>
+    </div>
+    <div class="section">
+      <div class="section-title">4. 数据的发送对象</div>
+      <div class="section-body">文件传输经过高强度加密，全部通过点对点通信（设备间直接通信）进行。传输数据不会经过外部服务器。
+
+但是，仅当无法建立WebRTC连接时，才会通过TURN连接经由中继服务器，此时传输的数据同样经过加密，第三方无法获知其内容。
+
+设备发现使用mDNS（仅限本地网络）。信令服务器仅用于建立连接，不会传输文件内容。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">5. 向第三方提供信息</div>
+      <div class="section-body">本应用不会向第三方出售、提供或披露您的信息，但依据法律要求的情况除外。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">6. 信息的删除</div>
+      <div class="section-body">卸载本应用后，设备中保存的所有设置、配对信息及传输历史都将被删除。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">7. 儿童隐私</div>
+      <div class="section-body">本应用不面向13岁以下儿童，也不会有意收集其个人信息。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">8. 政策的变更</div>
+      <div class="section-body">如修订本政策，将在应用更新时同时变更"最后更新日期"并通知您。继续使用本应用即视为您同意修订后的政策。</div>
+    </div>
+    <div class="section">
+      <div class="section-title">9. 联系我们</div>
+      <div class="section-body">如对隐私有任何疑问或意见，请通过应用的支持页面与我们联系。</div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function switchLang(lang) {
+    document.querySelectorAll('.policy').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
